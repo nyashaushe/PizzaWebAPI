@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "BcEzMR7b7Xk=",
+  "success": true,
+  "projectFilePath": "C:\\BYU TERM 5\\.NET\\PizzaWebAPI\\PizzaWebAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Owner\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.0-preview.7.25380.108\\microsoft.aspnetcore.openapi.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\Owner\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
